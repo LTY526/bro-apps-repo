@@ -2,7 +2,7 @@
   Bro Apps
 </h1>
 
-<h4 align="center">Multi-app <a href="https://sidestore.io/" target="_blank">SideStore</a> &amp; <a href="https://altstore.io/" target="_blank">AltStore</a> source for personal iOS apps by <a href="https://github.com/LTY526" target="_blank">LTY526</a>.</h4>
+<h4 align="center">Multi-app <a href="https://sidestore.io/" target="_blank">SideStore</a> &amp; <a href="https://altstore.io/" target="_blank">AltStore</a> source for personal iOS apps by <a href="https://github.com/LTY526" target="_blank">me</a>.</h4>
 
 <p align="center">
   <a href="#included-apps">Included Apps</a> •
