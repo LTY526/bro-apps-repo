@@ -7,7 +7,8 @@
   "website": "https://github.com/LTY526/bro-apps-repo",
   "tintColor": "#126451",
   "featuredApps": [
-    "local.bro-finance.ios"
+    "local.bro-finance.ios",
+    "local.bro-scanner.ios"
   ],
   "apps": [
     {
@@ -25,7 +26,7 @@
           "version": "0.4.4",
           "buildVersion": "14",
           "date": "2026-12-20T19:09:00+08:00",
-          "localizedDescription": "• Individual repayment rows on Home (traceable by repayment date without counting as income)\n• Split Bill auto-scrolls to the active friend's custom share input\n• Fixed Repayment flow to advance forward from Account to Date\n• Theme-reactive Dark & Light backgrounds across all 6 presets\n• Money Manager–inspired Add Transaction layout, calendar date selector & universal custom amount keypad",
+          "localizedDescription": "\u2022 Individual repayment rows on Home (traceable by repayment date without counting as income)\n\u2022 Split Bill auto-scrolls to the active friend's custom share input\n\u2022 Fixed Repayment flow to advance forward from Account to Date\n\u2022 Theme-reactive Dark & Light backgrounds across all 6 presets\n\u2022 Money Manager\u2013inspired Add Transaction layout, calendar date selector & universal custom amount keypad",
           "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-finance-v0.4.4-b14/bro-finance-0.4.4-unsigned.ipa",
           "size": 4797991,
           "sha256": "74fa3de727b427e6cfb5d9744e53674cfb354f7ab45ba0a731a35ea79e801878",
@@ -38,6 +39,36 @@
           "NSCameraUsageDescription": "Take photos of receipts to attach to your transactions.",
           "NSPhotoLibraryUsageDescription": "Choose receipt photos from your library to attach to transactions.",
           "NSFaceIDUsageDescription": "Unlock bro-finance to view your balances and transactions."
+        }
+      }
+    },
+    {
+      "name": "bro-scanner",
+      "bundleIdentifier": "local.bro-scanner.ios",
+      "developerName": "LTY526",
+      "subtitle": "Local-first document scanner & PDF/JPEG converter",
+      "localizedDescription": "Local-first iOS document scanner with VisionKit capture, non-destructive editing and native QuickLook Markup, independent High/Standard/Compact JPEG and PDF exports, and automatic Files app sync.",
+      "iconURL": "https://raw.githubusercontent.com/LTY526/bro-apps-repo/main/icons/local.bro-scanner.ios.png",
+      "tintColor": "#4338CA",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-21T23:20:51+08:00",
+          "localizedDescription": "\u2022 Native VisionKit document scanning, camera, Photos (HEIC\u2192JPEG), and Files import\n\u2022 Indigo Light / Dark / System theme with square List thumbnails, uniform 1:1 Grid, Sort, and collapsible Search\n\u2022 Independent High, Standard, and Compact JPEG & PDF exports with native Share Sheet\n\u2022 Hybrid non-destructive Editor with native QuickLook Markup, rotate, crop, filters, reorder, and Reset\n\u2022 Automatic Files app sync with one-tap Restore for externally deleted exports",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-scanner-v0.1.0-b1/bro-scanner-0.1.0-unsigned.ipa",
+          "size": 1051973,
+          "sha256": "76bf2aa4629b22a18d0239c8375dc3a921049f86db0434d710ac70c250d5ffd0",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Scan documents and take photos to save and convert.",
+          "NSPhotoLibraryUsageDescription": "Choose photos from your library to save and convert."
         }
       }
     }
