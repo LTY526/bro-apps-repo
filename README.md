@@ -24,6 +24,7 @@
 | App | Description | Latest | Min iOS | Links |
 | --- | --- | --- | --- | --- |
 | <img src="icons/local.bro-finance.ios.png" alt="bro-finance" width="44" align="middle">&nbsp; **[bro-finance](https://github.com/LTY526/bro-finance)** | Local-first personal finance ledger with multi-currency accounts, split bills & repayments, daily/monthly-rest loan tracking, savings pots, budgets, recurring schedules, Apple Shortcuts, and receipt attachments. | `v0.4.4` (b14) | iOS 26.0 | [GitHub](https://github.com/LTY526/bro-finance) • [Download `.ipa`](https://github.com/LTY526/bro-apps-repo/releases/download/bro-finance-v0.4.4-b14/bro-finance-0.4.4-unsigned.ipa) • [Install Guide](https://github.com/LTY526/bro-finance/blob/main/INSTALL.md) |
+| <img src="icons/local.bro-scanner.ios.png" alt="bro-scanner" width="44" align="middle">&nbsp; **[bro-scanner](https://github.com/LTY526/bro-scanner)** | Local-first document scanner with VisionKit capture, non-destructive editing and native QuickLook Markup, independent High/Standard/Compact JPEG & PDF exports, and automatic Files app sync. | `v0.1.0` (b1) | iOS 26.0 | [GitHub](https://github.com/LTY526/bro-scanner) • [Download `.ipa`](https://github.com/LTY526/bro-apps-repo/releases/download/bro-scanner-v0.1.0-b1/bro-scanner-0.1.0-unsigned.ipa) |
 
 <details>
   <summary>Latest release notes &amp; metadata</summary>
@@ -37,6 +38,16 @@
 
 - **Bundle ID**: `local.bro-finance.ios`
 - **SHA-256**: `74fa3de727b427e6cfb5d9744e53674cfb354f7ab45ba0a731a35ea79e801878`
+
+### bro-scanner `v0.1.0` (build 1)
+- Native VisionKit document scanning, camera, Photos (HEIC→JPEG), and Files import
+- Indigo Light / Dark / System theme with square List thumbnails, uniform 1:1 Grid, Sort, and collapsible Search
+- Independent High, Standard, and Compact JPEG & PDF exports with native Share Sheet
+- Hybrid non-destructive Editor with native QuickLook Markup, rotate, crop, filters, reorder, and Reset
+- Automatic Files app sync with one-tap Restore for externally deleted exports
+
+- **Bundle ID**: `local.bro-scanner.ios`
+- **SHA-256**: `76bf2aa4629b22a18d0239c8375dc3a921049f86db0434d710ac70c250d5ffd0`
 
 </details>
 
