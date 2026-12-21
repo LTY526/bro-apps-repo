@@ -1,4 +1,4 @@
-# LTY526 Apps — SideStore / AltStore Source
+# Bro Apps — SideStore / AltStore Source
 
 One multi-app SideStore / AltStore source for all personal iOS apps.
 
@@ -7,7 +7,7 @@ One multi-app SideStore / AltStore source for all personal iOS apps.
 Copy and add this Source URL in **SideStore → Sources → `+`** (or **AltStore → Browse → Sources → `+`**):
 
 ```text
-https://raw.githubusercontent.com/LTY526/altstore-source/main/source.json
+https://raw.githubusercontent.com/LTY526/bro-apps-repo/main/source.json
 ```
 
 ## Publish an Update (Existing App)

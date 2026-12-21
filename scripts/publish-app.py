@@ -26,7 +26,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SOURCE_PATH = REPO_ROOT / "source.json"
 ICONS_DIR = REPO_ROOT / "icons"
-DEFAULT_GH_REPO = "LTY526/altstore-source"
+DEFAULT_GH_REPO = "LTY526/bro-apps-repo"
 DEFAULT_BRANCH = "main"
 
 
@@ -77,7 +77,7 @@ def inspect_ipa(ipa_path: Path) -> dict:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Publish an iOS IPA to LTY526/altstore-source.")
+    parser = argparse.ArgumentParser(description="Publish an iOS IPA to LTY526/bro-apps-repo.")
     parser.add_argument("--ipa", required=True, help="Path to the .ipa file")
     parser.add_argument("--notes", default="", help="Release notes for this version")
     parser.add_argument("--icon", help="Optional path to app icon PNG (copied to icons/<bundleIdentifier>.png)")
