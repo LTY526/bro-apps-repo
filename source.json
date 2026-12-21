@@ -1,0 +1,46 @@
+{
+  "name": "LTY526 Apps",
+  "identifier": "com.lty526.altstore-source",
+  "subtitle": "Personal iOS apps by LTY526",
+  "description": "Direct SideStore / AltStore releases for bro-finance and other personal iOS apps.",
+  "iconURL": "https://raw.githubusercontent.com/LTY526/altstore-source/main/icons/local.bro-finance.ios.png",
+  "website": "https://github.com/LTY526/altstore-source",
+  "tintColor": "#126451",
+  "featuredApps": [
+    "local.bro-finance.ios"
+  ],
+  "apps": [
+    {
+      "name": "bro-finance",
+      "bundleIdentifier": "local.bro-finance.ios",
+      "developerName": "LTY526",
+      "subtitle": "Personal finance, splits, loans & budgets",
+      "localizedDescription": "Local-first personal finance tracker with multi-currency accounts, split bills and repayments, daily/monthly-rest loan tracking, savings pots, budgets, recurring schedules, and receipt attachments.",
+      "iconURL": "https://raw.githubusercontent.com/LTY526/altstore-source/main/icons/local.bro-finance.ios.png",
+      "tintColor": "#126451",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.4.4",
+          "buildVersion": "14",
+          "date": "2026-12-20T19:09:00+08:00",
+          "localizedDescription": "• Individual repayment rows on Home (traceable by repayment date without counting as income)\n• Split Bill auto-scrolls to the active friend's custom share input\n• Fixed Repayment flow to advance forward from Account to Date\n• Theme-reactive Dark & Light backgrounds across all 6 presets\n• Money Manager–inspired Add Transaction layout, calendar date selector & universal custom amount keypad",
+          "downloadURL": "https://github.com/LTY526/altstore-source/releases/download/bro-finance-v0.4.4-b14/bro-finance-0.4.4-unsigned.ipa",
+          "size": 4797991,
+          "sha256": "74fa3de727b427e6cfb5d9744e53674cfb354f7ab45ba0a731a35ea79e801878",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Take photos of receipts to attach to your transactions.",
+          "NSPhotoLibraryUsageDescription": "Choose receipt photos from your library to attach to transactions.",
+          "NSFaceIDUsageDescription": "Unlock bro-finance to view your balances and transactions."
+        }
+      }
+    }
+  ],
+  "news": []
+}
