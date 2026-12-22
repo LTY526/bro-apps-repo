@@ -24,7 +24,7 @@
 | App | Description | Latest | Min iOS | Links |
 | --- | --- | --- | --- | --- |
 | <img src="icons/local.bro-finance.ios.png" alt="bro-finance" width="44" align="middle">&nbsp; **[bro-finance](https://github.com/LTY526/bro-finance)** | Local-first personal finance ledger with multi-currency accounts, split bills & repayments, daily/monthly-rest loan tracking, savings pots, budgets, recurring schedules, Apple Shortcuts, and receipt attachments. | `v0.4.4` (b14) | iOS 26.0 | [GitHub](https://github.com/LTY526/bro-finance) • [Download `.ipa`](https://github.com/LTY526/bro-apps-repo/releases/download/bro-finance-v0.4.4-b14/bro-finance-0.4.4-unsigned.ipa) • [Install Guide](https://github.com/LTY526/bro-finance/blob/main/INSTALL.md) |
-| <img src="icons/local.bro-scanner.ios.png" alt="bro-scanner" width="44" align="middle">&nbsp; **[bro-scanner](https://github.com/LTY526/bro-scanner)** | Local-first document scanner with VisionKit capture, virtual folders & multi-item drag flocking, non-destructive editing and native QuickLook Markup, independent High/Standard/Compact JPEG & PDF exports, and automatic Files app sync. | `v0.1.1` (b2) | iOS 26.0 | [GitHub](https://github.com/LTY526/bro-scanner) • [Download `.ipa`](https://github.com/LTY526/bro-apps-repo/releases/download/bro-scanner-v0.1.1-b2/bro-scanner-0.1.1-unsigned.ipa) |
+| <img src="icons/local.bro-scanner.ios.png" alt="bro-scanner" width="44" align="middle">&nbsp; **[bro-scanner](https://github.com/LTY526/bro-scanner)** | Local-first document scanner with VisionKit capture, virtual folders & multi-item drag flocking, lossless PDF import preservation, non-destructive editing and native QuickLook Markup, independent High/Standard/Compact JPEG & PDF exports, and automatic Files app sync. | `v0.1.2` (b3) | iOS 26.0 | [GitHub](https://github.com/LTY526/bro-scanner) • [Download `.ipa`](https://github.com/LTY526/bro-apps-repo/releases/download/bro-scanner-v0.1.2-b3/bro-scanner-0.1.2-unsigned.ipa) |
 
 <details>
   <summary>Latest release notes &amp; metadata</summary>
@@ -39,16 +39,14 @@
 - **Bundle ID**: `local.bro-finance.ios`
 - **SHA-256**: `74fa3de727b427e6cfb5d9744e53674cfb354f7ab45ba0a731a35ea79e801878`
 
-### bro-scanner `v0.1.1` (build 2)
-- Organize documents into virtual folders with 2×2 cover-page previews in List & Grid views
-- Multi-select mode for batch moving documents to folders or batch deleting
-- Native iOS two-finger drag flocking to lift and drop multiple documents onto folders
-- Floating ungroup drop banner inside folders to drag one or multiple documents back to Documents
-- Dedicated sectioned List/Grid search results across all folders with folder badges & in-folder scope toggle
-- Folder picker in Document Info and safe folder delete prompt (Ungroup Documents vs. Delete Folder & Documents)
+### bro-scanner `v0.1.2` (build 3)
+- Preserve exact imported PDF files without rasterizing to JPEG (selectable text, vectors, and original bytes stay intact)
+- Keep imported images in JPEG format and reject unsupported or corrupt files cleanly
+- Losslessly merge multi-PDF imports and PDF appends while preserving native PDF pages
+- Open unmodified imported PDFs directly in QuickLook preview with full PDF clarity
 
 - **Bundle ID**: `local.bro-scanner.ios`
-- **SHA-256**: `29e164a4971726526337d51bd65e292311e370b4518749e659d9bff3fb21756f`
+- **SHA-256**: `2976f9a7d398e9e39591e81d2f2d2e751df40b201db0b97d39baf9c954cd1181`
 
 </details>
 
