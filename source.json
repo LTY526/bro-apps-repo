@@ -51,6 +51,16 @@
       },
       "versions": [
         {
+          "version": "0.5.0",
+          "buildVersion": "15",
+          "date": "2026-12-22T13:15:12+08:00",
+          "localizedDescription": "\u2022 Redesigned Add & Edit transaction UI with native iOS 26 styling, centered Hero Amount, inset SF Symbol rows, centered Transfer swap button, and Amount \u2192 Account \u2192 Category \u2192 Note guided flow\n\u2022 Refactored 4\u00d74 custom amount keypad with slim math operator strip, tall Next/OK target, and contextual 00 \u2194 . key for scalar math and FX rates\n\u2022 Unified rounded Liquid Glass input trays with borderless tonal Account and Category tiles and a native Apple Calendar\u2013style borderless date picker\n\u2022 Aligned Transaction Detail hero, inline FX rate pill, and metadata card with the create/update design\n\u2022 Updated Record Repayment flow so tapping Next advances to the Receiving Account selector\n\u2022 Added Insights Income breakdown alongside Spending with a native Income | Spending segmented picker\n\u2022 Fixed Home Calendar view top corner radius",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-finance-v0.5.0-b15/bro-finance-0.5.0-unsigned.ipa",
+          "size": 4968429,
+          "sha256": "ed94034258732a55855d376a8d4cd9c5ed23759d6dc91f0eb3501a3868a30ad6",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.4.4",
           "buildVersion": "14",
           "date": "2026-12-20T19:09:00+08:00",
@@ -65,8 +75,8 @@
         "entitlements": [],
         "privacy": {
           "NSCameraUsageDescription": "Take photos of receipts to attach to your transactions.",
-          "NSPhotoLibraryUsageDescription": "Choose receipt photos from your library to attach to transactions.",
-          "NSFaceIDUsageDescription": "Unlock bro-finance to view your balances and transactions."
+          "NSFaceIDUsageDescription": "Unlock bro-finance to view your balances and transactions.",
+          "NSPhotoLibraryUsageDescription": "Choose receipt photos from your library to attach to transactions."
         }
       }
     },
