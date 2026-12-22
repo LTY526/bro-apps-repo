@@ -23,21 +23,21 @@
 
 | App | Description | Latest | Min iOS | Links |
 | --- | --- | --- | --- | --- |
-| <img src="icons/local.bro-finance.ios.png" alt="bro-finance" width="44" align="middle">&nbsp; **[bro-finance](https://github.com/LTY526/bro-finance)** | Local-first personal finance ledger with multi-currency accounts, split bills & repayments, daily/monthly-rest loan tracking, savings pots, budgets, recurring schedules, Apple Shortcuts, and receipt attachments. | `v0.4.4` (b14) | iOS 26.0 | [GitHub](https://github.com/LTY526/bro-finance) • [Download `.ipa`](https://github.com/LTY526/bro-apps-repo/releases/download/bro-finance-v0.4.4-b14/bro-finance-0.4.4-unsigned.ipa) • [Install Guide](https://github.com/LTY526/bro-finance/blob/main/INSTALL.md) |
+| <img src="icons/local.bro-finance.ios.png" alt="bro-finance" width="44" align="middle">&nbsp; **[bro-finance](https://github.com/LTY526/bro-finance)** | Local-first personal finance ledger with native iOS 26 transaction entry, historical FX snapshots & live rate sync, split bills & repayments, trackable loans with dated sync adjustments, savings pots, budgets, recurring schedules, Apple Shortcuts, append-only audit log, auto-backups, and receipt attachments. | `v0.6.0` (b16) | iOS 26.0 | [GitHub](https://github.com/LTY526/bro-finance) • [Download `.ipa`](https://github.com/LTY526/bro-apps-repo/releases/download/bro-finance-v0.6.0-b16/bro-finance-0.6.0-unsigned.ipa) • [Install Guide](https://github.com/LTY526/bro-finance/blob/main/INSTALL.md) |
 | <img src="icons/local.bro-scanner.ios.png" alt="bro-scanner" width="44" align="middle">&nbsp; **[bro-scanner](https://github.com/LTY526/bro-scanner)** | Local-first document scanner with VisionKit capture, virtual folders & multi-item drag flocking, lossless PDF import preservation, batch exports (individual files or folder-structured ZIP with per-doc overrides), non-destructive editing and native QuickLook Markup, and automatic Files app sync. | `v0.1.3` (b4) | iOS 26.0 | [GitHub](https://github.com/LTY526/bro-scanner) • [Download `.ipa`](https://github.com/LTY526/bro-apps-repo/releases/download/bro-scanner-v0.1.3-b4/bro-scanner-0.1.3-unsigned.ipa) |
 
 <details>
   <summary>Latest release notes &amp; metadata</summary>
 
-### bro-finance `v0.4.4` (build 14)
-- Individual repayment rows on Home (traceable by repayment date without counting as income)
-- Split Bill auto-scrolls to the active friend's custom share input
-- Fixed Repayment flow to advance forward from Account to Date
-- Theme-reactive Dark & Light backgrounds across all 6 presets
-- Compact Add Transaction layout, calendar date selector & universal custom amount keypad
+### bro-finance `v0.6.0` (build 16)
+- Dated loan balance sync adjustments (preserving historical loan charts) & safe `v2 → v3` migration with permanent `ledger.pre-v3.json` backup
+- Daily USD-anchored historical FX snapshots with **Past reports** toggle (**Transaction date rate** default vs **Current rate**), pinned manual rate overrides, and optional keyless Frankfurter live rate sync (**Off** by default)
+- Append-only local Audit Log (`audit-log.jsonl`) bundled in ZIP backups with PrivacyLock amount masking and collapsible Transaction Detail Change History
+- Change-aware local Auto Backups with SHA-256 deduplication, optional Files mirror, and fail-closed pre-destructive safety snapshots
+- Native iOS 26 transaction composer, 4×4 contextual cent keypad, borderless Apple Calendar picker, and Insights `Income | Spending` breakdown
 
 - **Bundle ID**: `local.bro-finance.ios`
-- **SHA-256**: `74fa3de727b427e6cfb5d9744e53674cfb354f7ab45ba0a731a35ea79e801878`
+- **SHA-256**: `80dfca967e332d15107ad16097746d4c3dc0916548a0bfcabb64118059f7c110`
 
 ### bro-scanner `v0.1.3` (build 4)
 - Batch export multiple selected folders and documents in one go

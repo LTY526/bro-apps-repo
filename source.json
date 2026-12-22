@@ -16,7 +16,7 @@
       "bundleIdentifier": "local.bro-finance.ios",
       "developerName": "LTY526",
       "subtitle": "Personal finance, splits, loans & budgets",
-      "localizedDescription": "Local-first personal finance tracker with multi-currency accounts, split bills and repayments, daily/monthly-rest loan tracking, savings pots, budgets, recurring schedules, and receipt attachments.",
+      "localizedDescription": "Local-first personal finance ledger with native iOS 26 transaction entry, multi-currency accounts, historical FX snapshots & optional live rate updates, split bills & repayments, daily/monthly-rest loan tracking with dated balance syncs, savings pots, budgets, recurring schedules, append-only audit log, automatic local backups, and receipt attachments.",
       "iconURL": "https://raw.githubusercontent.com/LTY526/bro-apps-repo/main/icons/local.bro-finance.ios.png",
       "tintColor": "#126451",
       "category": "utilities",
@@ -44,6 +44,11 @@
           },
           {
             "imageURL": "https://raw.githubusercontent.com/LTY526/bro-finance/main/docs/assets/screenshots/dark/split.png",
+            "width": 804,
+            "height": 1748
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/LTY526/bro-finance/main/docs/assets/screenshots/dark/fx.png",
             "width": 804,
             "height": 1748
           }
