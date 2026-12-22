@@ -93,28 +93,33 @@
         "iphone": [
           {
             "imageURL": "https://raw.githubusercontent.com/LTY526/bro-scanner/main/docs/screenshots/dark-documents-list.png",
-            "width": 1206,
-            "height": 2622
+            "width": 1320,
+            "height": 2868
           },
           {
             "imageURL": "https://raw.githubusercontent.com/LTY526/bro-scanner/main/docs/screenshots/dark-documents-grid.png",
-            "width": 1206,
-            "height": 2622
+            "width": 1320,
+            "height": 2868
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/LTY526/bro-scanner/main/docs/screenshots/dark-batch-export.png",
+            "width": 1320,
+            "height": 2868
           },
           {
             "imageURL": "https://raw.githubusercontent.com/LTY526/bro-scanner/main/docs/screenshots/dark-document-detail.png",
-            "width": 1206,
-            "height": 2622
+            "width": 1320,
+            "height": 2868
           },
           {
             "imageURL": "https://raw.githubusercontent.com/LTY526/bro-scanner/main/docs/screenshots/dark-editor.png",
-            "width": 1206,
-            "height": 2622
+            "width": 1320,
+            "height": 2868
           },
           {
             "imageURL": "https://raw.githubusercontent.com/LTY526/bro-scanner/main/docs/screenshots/dark-settings.png",
-            "width": 1206,
-            "height": 2622
+            "width": 1320,
+            "height": 2868
           }
         ]
       },
