@@ -51,6 +51,16 @@
       },
       "versions": [
         {
+          "version": "0.6.0",
+          "buildVersion": "16",
+          "date": "2026-12-22T19:05:40+08:00",
+          "localizedDescription": "v0.6.0 (build 16): Dated loan balance sync adjustments & safe v2->v3 migration (preserving permanent ledger.pre-v3.json); daily USD-anchored historical FX snapshots with Past reports mode toggle (Transaction date rate default vs Current rate), pinned manual overrides, and optional keyless live rate sync via Frankfurter (Off by default); append-only local Audit Log bundled in ZIP backups with PrivacyLock masking and Transaction Detail Change History; change-aware Auto Backups with SHA-256 deduplication, optional Files mirror, and mandatory pre-destructive safety snapshots.",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-finance-v0.6.0-b16/bro-finance-0.6.0-unsigned.ipa",
+          "size": 5300680,
+          "sha256": "80dfca967e332d15107ad16097746d4c3dc0916548a0bfcabb64118059f7c110",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.5.0",
           "buildVersion": "15",
           "date": "2026-12-22T13:15:12+08:00",
