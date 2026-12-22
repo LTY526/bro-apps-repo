@@ -20,7 +20,35 @@
       "iconURL": "https://raw.githubusercontent.com/LTY526/bro-apps-repo/main/icons/local.bro-finance.ios.png",
       "tintColor": "#126451",
       "category": "utilities",
-      "screenshots": [],
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/LTY526/bro-finance/main/docs/assets/screenshots/dark/home.png",
+            "width": 804,
+            "height": 1748
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/LTY526/bro-finance/main/docs/assets/screenshots/dark/entry.png",
+            "width": 804,
+            "height": 1748
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/LTY526/bro-finance/main/docs/assets/screenshots/dark/insights.png",
+            "width": 804,
+            "height": 1748
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/LTY526/bro-finance/main/docs/assets/screenshots/dark/accounts.png",
+            "width": 804,
+            "height": 1748
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/LTY526/bro-finance/main/docs/assets/screenshots/dark/split.png",
+            "width": 804,
+            "height": 1748
+          }
+        ]
+      },
       "versions": [
         {
           "version": "0.4.4",
@@ -51,7 +79,35 @@
       "iconURL": "https://raw.githubusercontent.com/LTY526/bro-apps-repo/main/icons/local.bro-scanner.ios.png",
       "tintColor": "#4338CA",
       "category": "utilities",
-      "screenshots": [],
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/LTY526/bro-scanner/main/docs/screenshots/dark-documents-list.png",
+            "width": 1206,
+            "height": 2622
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/LTY526/bro-scanner/main/docs/screenshots/dark-documents-grid.png",
+            "width": 1206,
+            "height": 2622
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/LTY526/bro-scanner/main/docs/screenshots/dark-document-detail.png",
+            "width": 1206,
+            "height": 2622
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/LTY526/bro-scanner/main/docs/screenshots/dark-editor.png",
+            "width": 1206,
+            "height": 2622
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/LTY526/bro-scanner/main/docs/screenshots/dark-settings.png",
+            "width": 1206,
+            "height": 2622
+          }
+        ]
+      },
       "versions": [
         {
           "version": "0.1.0",
