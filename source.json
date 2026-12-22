@@ -120,6 +120,16 @@
       },
       "versions": [
         {
+          "version": "0.1.2",
+          "buildVersion": "3",
+          "date": "2026-12-22T16:11:40+08:00",
+          "localizedDescription": "- Preserve exact imported PDF files without rasterizing to JPEG (selectable text, vectors, and original bytes stay intact)\n- Keep imported images in JPEG format and reject unsupported or corrupt files cleanly\n- Losslessly merge multi-PDF imports and PDF appends while preserving native PDF pages\n- Open unmodified imported PDFs directly in QuickLook preview with full PDF clarity",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-scanner-v0.1.2-b3/bro-scanner-0.1.2-unsigned.ipa",
+          "size": 1347369,
+          "sha256": "2976f9a7d398e9e39591e81d2f2d2e751df40b201db0b97d39baf9c954cd1181",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.1.1",
           "buildVersion": "2",
           "date": "2026-12-22T11:51:19+08:00",
