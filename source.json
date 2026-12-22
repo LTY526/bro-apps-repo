@@ -85,7 +85,7 @@
       "bundleIdentifier": "local.bro-scanner.ios",
       "developerName": "LTY526",
       "subtitle": "Local-first document scanner & PDF/JPEG converter",
-      "localizedDescription": "Local-first iOS document scanner with VisionKit capture, non-destructive editing and native QuickLook Markup, independent High/Standard/Compact JPEG and PDF exports, and automatic Files app sync.",
+      "localizedDescription": "Local-first iOS document scanner with VisionKit capture, virtual folders & drag flocking, lossless PDF import preservation, batch exports (individual files or folder-structured ZIP with per-document overrides), non-destructive editing and native QuickLook Markup, and automatic Files app sync.",
       "iconURL": "https://raw.githubusercontent.com/LTY526/bro-apps-repo/main/icons/local.bro-scanner.ios.png",
       "tintColor": "#4338CA",
       "category": "utilities",
@@ -119,6 +119,16 @@
         ]
       },
       "versions": [
+        {
+          "version": "0.1.3",
+          "buildVersion": "4",
+          "date": "2026-12-22T17:58:24+08:00",
+          "localizedDescription": "\u2022 Batch export multiple selected folders and documents in one go\n\u2022 Batch Export modal with global defaults (Original / PDF / JPEG and High / Standard / Compact) plus one-tap per-document format & quality overrides\n\u2022 Export as Individual Files or as a folder-structured ZIP archive (grouped docs in subfolders, ungrouped docs at root) without cluttering saved Formats\n\u2022 Unified multi-select across folders and documents with Export, Move, and safe batch Delete\n\u2022 Standardized unified format handlers, import/export pipelines, and updated documentation & screenshots",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-scanner-v0.1.3-b4/bro-scanner-0.1.3-unsigned.ipa",
+          "size": 1489484,
+          "sha256": "49994eb1fa9dabebf78efdd583c270158067e4b8d221b0653c184b34c3cb3d77",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.2",
           "buildVersion": "3",
