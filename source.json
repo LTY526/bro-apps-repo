@@ -110,6 +110,16 @@
       },
       "versions": [
         {
+          "version": "0.1.1",
+          "buildVersion": "2",
+          "date": "2026-12-22T11:51:19+08:00",
+          "localizedDescription": "\u2022 Organize documents into virtual folders with 2\u00d72 cover-page previews in List & Grid views\n\u2022 Multi-select mode for batch moving documents to folders or batch deleting\n\u2022 Native iOS two-finger drag flocking to lift and drop multiple documents onto folders\n\u2022 Floating ungroup drop banner inside folders to drag one or multiple documents back to Documents\n\u2022 Dedicated sectioned List/Grid search results across all folders with folder badges & in-folder scope toggle\n\u2022 Folder picker in Document Info and safe folder delete prompt (Ungroup Documents vs. Delete Folder & Documents)",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-scanner-v0.1.1-b2/bro-scanner-0.1.1-unsigned.ipa",
+          "size": 1337874,
+          "sha256": "29e164a4971726526337d51bd65e292311e370b4518749e659d9bff3fb21756f",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.1.0",
           "buildVersion": "1",
           "date": "2026-12-21T23:20:51+08:00",
