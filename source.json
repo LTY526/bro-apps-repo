@@ -8,7 +8,8 @@
   "tintColor": "#126451",
   "featuredApps": [
     "local.bro-finance.ios",
-    "local.bro-scanner.ios"
+    "local.bro-scanner.ios",
+    "local.bro-watch.ios"
   ],
   "apps": [
     {
@@ -185,6 +186,35 @@
         "privacy": {
           "NSCameraUsageDescription": "Scan documents and take photos to save and convert.",
           "NSPhotoLibraryUsageDescription": "Choose photos from your library to save and convert."
+        }
+      }
+    },
+    {
+      "name": "bro-watch",
+      "bundleIdentifier": "local.bro-watch.ios",
+      "developerName": "LTY526",
+      "subtitle": "Self-hosted media discovery, requests & downloads",
+      "localizedDescription": "Native iOS client for self-hosted bro-watch servers with catalog discovery, search, media requests, credit tracking, live download monitoring, notifications, and full admin controls.",
+      "iconURL": "https://raw.githubusercontent.com/LTY526/bro-apps-repo/main/icons/local.bro-watch.ios.png",
+      "tintColor": "#0891B2",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-25T19:58:41+08:00",
+          "localizedDescription": "\u2022 Connect to any self-hosted bro-watch server (HTTPS, LAN, or Tailscale) with multi-server switching and 90-day sliding Bearer sessions in Keychain\n\u2022 Ocean Teal Light, Dark & System theme with native iOS 26 Liquid Glass navigation and full web feature parity\n\u2022 Customizable Discover shelves, instant search, Title Detail with Jellyfin availability & clickable IMDb links, and 1-credit movie/series request creation\n\u2022 Live SSE updates for Requests, Credits, Notifications Inbox, and Admin Downloads with live tab badges\n\u2022 Full Admin suite: Source Picker with batch season matching, Folder Browser with Jellyfin/Smart naming & No-Clobber protection, Downloads queue controls, Users & per-user Credits, all 5 Server Settings pages, and Outbox job retry",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-watch-v0.1.0-b1/bro-watch-0.1.0-unsigned.ipa",
+          "size": 4004111,
+          "sha256": "654a7476f730f3f6fa0b4588631eddb4d9cb59bf15b0627c2d279b300bbc3e2a",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Connect to your self-hosted bro-watch server on your local network."
         }
       }
     }
