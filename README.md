@@ -25,6 +25,7 @@
 | --- | --- | --- | --- | --- |
 | <img src="icons/local.bro-finance.ios.png" alt="bro-finance" width="44" align="middle">&nbsp; **[bro-finance](https://github.com/LTY526/bro-finance)** | Local-first personal finance ledger with native iOS 26 transaction entry, historical FX snapshots & live rate sync, split bills & repayments, trackable loans with dated sync adjustments, savings pots, budgets, recurring schedules, Apple Shortcuts, append-only audit log, auto-backups, and receipt attachments. | `v0.6.0` (b16) | iOS 26.0 | [GitHub](https://github.com/LTY526/bro-finance) • [Download `.ipa`](https://github.com/LTY526/bro-apps-repo/releases/download/bro-finance-v0.6.0-b16/bro-finance-0.6.0-unsigned.ipa) • [Install Guide](https://github.com/LTY526/bro-finance/blob/main/INSTALL.md) |
 | <img src="icons/local.bro-scanner.ios.png" alt="bro-scanner" width="44" align="middle">&nbsp; **[bro-scanner](https://github.com/LTY526/bro-scanner)** | Local-first document scanner with VisionKit capture, virtual folders & multi-item drag flocking, lossless PDF import preservation, batch exports (individual files or folder-structured ZIP with per-doc overrides), non-destructive editing and native QuickLook Markup, and automatic Files app sync. | `v0.1.3` (b4) | iOS 26.0 | [GitHub](https://github.com/LTY526/bro-scanner) • [Download `.ipa`](https://github.com/LTY526/bro-apps-repo/releases/download/bro-scanner-v0.1.3-b4/bro-scanner-0.1.3-unsigned.ipa) |
+| <img src="icons/local.bro-watch.ios.png" alt="bro-watch" width="44" align="middle">&nbsp; **[bro-watch](https://github.com/LTY526/bro-watch-ios)** | Native iOS 26 client for self-hosted `bro-watch` servers with multi-server switching, customizable Discover shelves, search, Jellyfin availability, 1-credit media requests, live SSE notifications & credits, and full Admin controls (Source Picker, batch season matcher, Folder Browser, Downloads queue, Users, Server Settings, and Outbox). | `v0.1.0` (b1) | iOS 26.0 | [GitHub](https://github.com/LTY526/bro-watch-ios) • [Download `.ipa`](https://github.com/LTY526/bro-apps-repo/releases/download/bro-watch-v0.1.0-b1/bro-watch-0.1.0-unsigned.ipa) |
 
 <details>
   <summary>Latest release notes &amp; metadata</summary>
@@ -48,6 +49,16 @@
 
 - **Bundle ID**: `local.bro-scanner.ios`
 - **SHA-256**: `49994eb1fa9dabebf78efdd583c270158067e4b8d221b0653c184b34c3cb3d77`
+
+### bro-watch `v0.1.0` (build 1)
+- Connect to any self-hosted `bro-watch` server (HTTPS, LAN, or Tailscale) with multi-server switching and 90-day sliding Bearer sessions stored in Keychain
+- Ocean Teal Light, Dark & System theme with native iOS 26 Liquid Glass navigation and full web feature parity
+- Customizable Discover shelves, instant search, Title Detail with Jellyfin availability & clickable IMDb links, and 1-credit movie/series request creation
+- Live SSE updates for Requests, Credits, Notifications Inbox, and Admin Downloads with live tab badges
+- Full Admin suite: Source Picker with batch season matching, Folder Browser with Jellyfin/Smart naming & No-Clobber protection, Downloads queue controls, Users & per-user Credits, all 5 Server Settings pages, and Outbox job retry
+
+- **Bundle ID**: `local.bro-watch.ios`
+- **SHA-256**: `654a7476f730f3f6fa0b4588631eddb4d9cb59bf15b0627c2d279b300bbc3e2a`
 
 </details>
 

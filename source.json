@@ -198,7 +198,40 @@
       "iconURL": "https://raw.githubusercontent.com/LTY526/bro-apps-repo/main/icons/local.bro-watch.ios.png",
       "tintColor": "#0891B2",
       "category": "entertainment",
-      "screenshots": [],
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/LTY526/bro-watch-ios/main/docs/screenshots/dark-discover.png",
+            "width": 1206,
+            "height": 2622
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/LTY526/bro-watch-ios/main/docs/screenshots/dark-title.png",
+            "width": 1206,
+            "height": 2622
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/LTY526/bro-watch-ios/main/docs/screenshots/dark-requests.png",
+            "width": 1206,
+            "height": 2622
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/LTY526/bro-watch-ios/main/docs/screenshots/dark-downloads.png",
+            "width": 1206,
+            "height": 2622
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/LTY526/bro-watch-ios/main/docs/screenshots/dark-settings.png",
+            "width": 1206,
+            "height": 2622
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/LTY526/bro-watch-ios/main/docs/screenshots/dark-connect.png",
+            "width": 1206,
+            "height": 2622
+          }
+        ]
+      },
       "versions": [
         {
           "version": "0.1.0",
