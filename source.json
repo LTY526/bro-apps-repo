@@ -234,6 +234,16 @@
       },
       "versions": [
         {
+          "version": "0.3.0",
+          "buildVersion": "3",
+          "date": "2026-12-26T12:43:18+08:00",
+          "localizedDescription": "\u2022 Library Root Folder Picker: browse mounted server folders directly in Admin \u2192 Jellyfin & Libraries without manually setting MEDIA_ROOTS\n\u2022 Sortable Requests: sort Active and Hidden requests by created date, fulfillment date, updated date, title, status, user (admin), or hidden date while preserving exact server pagination order\n\u2022 Bulk Hide & Restore: multi-select requests with Select All to hide or restore multiple items at once with undo support\n\u2022 Admin Direct-Download Tracking: direct downloads from Title Detail now appear in Requests with a Direct badge and poster artwork\n\u2022 Downloader Settings Polish: aligned Concurrency & Connections layout and styling with Speed Limits",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-watch-v0.3.0-b3/bro-watch-0.3.0-unsigned.ipa",
+          "size": 4877517,
+          "sha256": "9c2e8568683c917911589094573681ab02af795b797e2298d4b770d54b890e29",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.2.0",
           "buildVersion": "2",
           "date": "2026-12-26T09:41:51+08:00",
