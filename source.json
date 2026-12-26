@@ -234,6 +234,16 @@
       },
       "versions": [
         {
+          "version": "0.3.3",
+          "buildVersion": "6",
+          "date": "2026-12-26T14:22:37+08:00",
+          "localizedDescription": "\u2022 Fixed keyboard dismissing while typing into Library Root Label, Slug ID, or Container Path in Jellyfin & Libraries Settings (keyed rows by stable UUID instead of mutable Slug ID)",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-watch-v0.3.3-b6/bro-watch-0.3.3-unsigned.ipa",
+          "size": 4885220,
+          "sha256": "2342dd183c8c86f0c596ca46ef6913c34768a742e48d4a4122a6999fed4d2cca",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.3.2",
           "buildVersion": "5",
           "date": "2026-12-26T14:03:43+08:00",
