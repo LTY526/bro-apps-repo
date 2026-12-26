@@ -234,6 +234,16 @@
       },
       "versions": [
         {
+          "version": "0.3.4",
+          "buildVersion": "7",
+          "date": "2026-12-26T14:50:12+08:00",
+          "localizedDescription": "\u2022 Added on-demand Refresh Library button in Admin \u2192 Jellyfin & Libraries Settings to trigger a Jellyfin scan and clear the server availability cache using saved or unsaved credentials",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-watch-v0.3.4-b7/bro-watch-0.3.4-unsigned.ipa",
+          "size": 4896154,
+          "sha256": "daae62761a773c8034d0191d8846e5dc9f66a9a009a610997122c3e1df3c70e7",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.3.3",
           "buildVersion": "6",
           "date": "2026-12-26T14:22:37+08:00",
