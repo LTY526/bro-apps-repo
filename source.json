@@ -234,6 +234,16 @@
       },
       "versions": [
         {
+          "version": "0.3.2",
+          "buildVersion": "5",
+          "date": "2026-12-26T14:03:43+08:00",
+          "localizedDescription": "\u2022 Fixed vertical alignment and spacing of the In Library checkmark and download button on episode rows in Title Detail",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-watch-v0.3.2-b5/bro-watch-0.3.2-unsigned.ipa",
+          "size": 4880005,
+          "sha256": "7735ec5e5274df6ada27bf1777de613255d6ed7a238e23646e06b486725c867d",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.3.1",
           "buildVersion": "4",
           "date": "2026-12-26T13:00:16+08:00",
