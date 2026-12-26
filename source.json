@@ -234,6 +234,16 @@
       },
       "versions": [
         {
+          "version": "0.3.1",
+          "buildVersion": "4",
+          "date": "2026-12-26T13:00:16+08:00",
+          "localizedDescription": "\u2022 Fixed horizontal screen overflow on Title Detail (and other chip views) when a metadata chip like Country is wider than the column",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-watch-v0.3.1-b4/bro-watch-0.3.1-unsigned.ipa",
+          "size": 4878015,
+          "sha256": "f124ba40b24455270bcb6090f2665ee4ba50c8d1ea865b0f7a27b5b98f5619ee",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.3.0",
           "buildVersion": "3",
           "date": "2026-12-26T12:43:18+08:00",
