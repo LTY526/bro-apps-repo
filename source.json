@@ -234,6 +234,16 @@
       },
       "versions": [
         {
+          "version": "0.2.0",
+          "buildVersion": "2",
+          "date": "2026-12-26T09:41:51+08:00",
+          "localizedDescription": "\u2022 Admin OpenSubtitles integration: configure credentials & languages in Settings, attach subtitles during Source Picker & request fulfillment, or use standalone Find Subtitles on Title Detail\n\u2022 Per-user Request Hiding: hide & restore finished requests with the bottom Hidden (N) toggle and automatic unhide on status changes\n\u2022 Email Notification Gate: hides email prompts when disabled by admin and shows a clear read-only banner in Account\n\u2022 Saved Source Picker Preferences: server-synced per-admin quality, sort order, and cached-only filters\n\u2022 Admin Users Email View: inspect and copy each user's registered notification emails directly from Admin \u2192 Users",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-watch-v0.2.0-b2/bro-watch-0.2.0-unsigned.ipa",
+          "size": 4703663,
+          "sha256": "c4dc57e992e5e7d2c3db9be24768b7aee5117bf0ec41bdd7490298e16e3dda9d",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.1.0",
           "buildVersion": "1",
           "date": "2026-12-25T19:58:41+08:00",
