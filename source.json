@@ -234,6 +234,16 @@
       },
       "versions": [
         {
+          "version": "0.5.0",
+          "buildVersion": "9",
+          "date": "2026-12-28T23:13:12+08:00",
+          "localizedDescription": "\u2022 Dynamic Fulfillment Providers Settings: manage AIOStreams, OpenList, Direct URLs, and future server-registered providers from one schema-driven Providers hub with inline on/off toggles, write-only secrets, and live connection tests\n\u2022 Per-Provider & Global Download Limits: configure per-provider max concurrent downloads, provider aggregate speed limit, optional per-file speed override, and connections/split while always respecting global ceilings in Downloader Settings\n\u2022 Dynamic Scrollable Source Picker: automatically hides disabled or unconfigured providers, scales cleanly beyond 3 providers with scrollable filter chips, and supports future browse or URL-paste providers without app edits\n\u2022 Downloads Provider Filter: filter both Active and History transfers by provider with scrollable chips, uniform provider badges, metadata-driven Retry with Fresh URL handling, and preserved unfiltered Active tab badge\n\u2022 Full v0.4.0 Server Compatibility: gracefully synthesizes provider descriptors and falls back to legacy settings/test endpoints when connected to older bro-watch servers",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-watch-v0.5.0-b9/bro-watch-0.5.0-unsigned.ipa",
+          "size": 5828333,
+          "sha256": "cb731ec7de208906d376034697f59f91aebfe2aa4fab63c7b2ac40b265cd5e6e",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.4.0",
           "buildVersion": "8",
           "date": "2026-12-28T16:54:01+08:00",
