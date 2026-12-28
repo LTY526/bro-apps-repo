@@ -234,6 +234,16 @@
       },
       "versions": [
         {
+          "version": "0.4.0",
+          "buildVersion": "8",
+          "date": "2026-12-28T16:54:01+08:00",
+          "localizedDescription": "\u2022 Multi-Source Fulfillment: switch between AIOStreams, OpenList Cloud Drive, and Direct URLs when fulfilling titles or pending user requests\n\u2022 OpenList Integration: configure OpenList URL, write-only admin token, and Proxy/Direct download mode in Admin \u2192 OpenList Settings with live connection test and mounted drive discovery\n\u2022 Unified Episode Mapper: automatically maps Western, CJK, anime, and specials filenames as Video, Subtitle (paired or standalone with language tags), or Uncategorized (download to directory or remove from batch)\n\u2022 Direct URLs & Retry with Fresh URL: paste direct HTTP(S) links with optional headers, probe extensionless URLs on demand, and retry failed direct downloads with a fresh URL directly from Downloads\n\u2022 Downloads Badges & Reliability: added OpenList, Direct URL, and Extra badges in Downloads plus stability improvements",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-watch-v0.4.0-b8/bro-watch-0.4.0-unsigned.ipa",
+          "size": 5523533,
+          "sha256": "1e64f93ed91622b510772a51290be3d7af7e82acbeac474c1c070557e7507190",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.3.4",
           "buildVersion": "7",
           "date": "2026-12-26T14:50:12+08:00",
