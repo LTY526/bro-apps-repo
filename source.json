@@ -234,6 +234,16 @@
       },
       "versions": [
         {
+          "version": "0.5.1",
+          "buildVersion": "10",
+          "date": "2026-12-29T12:43:49+08:00",
+          "localizedDescription": "Show Queuing status instead of Downloading for queued downloads, requests, and subtitle targets; split mixed request counts with active-only progress; align with bro-watch v0.5.1 safe .aria2 resume and 5xx/EOF auto-retry.",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-watch-v0.5.1-b10/bro-watch-0.5.1-unsigned.ipa",
+          "size": 5832006,
+          "sha256": "e81574624300feff225cf93842b3a685990c9ded14238a9d8ba36f0ef4d24eb6",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.5.0",
           "buildVersion": "9",
           "date": "2026-12-28T23:13:12+08:00",
