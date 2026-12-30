@@ -57,6 +57,16 @@
       },
       "versions": [
         {
+          "version": "0.6.2",
+          "buildVersion": "18",
+          "date": "2026-12-30T16:41:28+08:00",
+          "localizedDescription": "UI polish on bro-design v0.1.2: unified Home Owed to you section with transaction list style, extended Category/Account tray smoothly to bottom edge with taller 48pt subcategory tiles, matched Receipt chip height to Repeat/Split/Tags, fixed duplicate # on single-tag chips, and refined Due Now Skip/Confirm buttons.",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-finance-v0.6.2-b18/bro-finance-0.6.2-unsigned.ipa",
+          "size": 5193970,
+          "sha256": "2edeff699607dd96fd11cf42b2ee5064e801709b7d9b8b882fd867dda29db141",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.6.1",
           "buildVersion": "17",
           "date": "2026-12-30T15:00:23+08:00",
