@@ -161,6 +161,16 @@
       },
       "versions": [
         {
+          "version": "0.1.5",
+          "buildVersion": "6",
+          "date": "2026-12-30T16:43:31+08:00",
+          "localizedDescription": "UI polish on bro-design v0.1.2: smooth scrolling of document list behind the floating iOS 26 Liquid Glass tab bar, live color-theme tinting on the tab bar, and matched menu chip heights.",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-scanner-v0.1.5-b6/bro-scanner-0.1.5-unsigned.ipa",
+          "size": 1543447,
+          "sha256": "8fcffbbeeca1ef54141a8874e0c30820825029bb18e818653f52c08fb8a5355a",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.1.4",
           "buildVersion": "5",
           "date": "2026-12-30T15:01:26+08:00",
