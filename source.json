@@ -57,6 +57,16 @@
       },
       "versions": [
         {
+          "version": "0.6.1",
+          "buildVersion": "17",
+          "date": "2026-12-30T15:00:23+08:00",
+          "localizedDescription": "Standardize UI on shared bro-design v0.1.1 tokens and components: unified BroColor tokens across all 6 WCAG 2.1 AA presets, native iOS 26 Liquid Glass buttons and chips, two-tier table/card list grammar with flush card headers, native toolbar sheets, and zero hardcoded styling drift.",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-finance-v0.6.1-b17/bro-finance-0.6.1-unsigned.ipa",
+          "size": 5195739,
+          "sha256": "caf957b611408cd6e68bbefbe945b77af2ec0ddd10ebd4d440278e311bd76e38",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.6.0",
           "buildVersion": "16",
           "date": "2026-12-22T19:05:40+08:00",
