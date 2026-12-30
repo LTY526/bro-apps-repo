@@ -254,6 +254,16 @@
       },
       "versions": [
         {
+          "version": "0.5.2",
+          "buildVersion": "11",
+          "date": "2026-12-30T15:02:38+08:00",
+          "localizedDescription": "Adopt shared bro-design v0.1.1 design system: live 6-preset color theme + Light/Dark/System Appearance screen, WCAG 2.1 AA Ocean Light accent (#0E7490), unified BroColor tokens, native iOS 26 Liquid Glass controls, ContentUnavailableView empty states, flush card headers, and zero hardcoded styling drift.",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-watch-v0.5.2-b11/bro-watch-0.5.2-unsigned.ipa",
+          "size": 5960921,
+          "sha256": "2db7461a960e236ae1e36b702a8c1c22b6e41ef719bfdc36d2deac4502372a84",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.5.1",
           "buildVersion": "10",
           "date": "2026-12-29T12:43:49+08:00",
