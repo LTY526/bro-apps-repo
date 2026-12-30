@@ -216,7 +216,7 @@
       "subtitle": "Self-hosted media discovery, requests & downloads",
       "localizedDescription": "Native iOS client for self-hosted bro-watch servers with catalog discovery, search, media requests, credit tracking, live download monitoring, notifications, and full admin controls.",
       "iconURL": "https://raw.githubusercontent.com/LTY526/bro-apps-repo/main/icons/local.bro-watch.ios.png",
-      "tintColor": "#0891B2",
+      "tintColor": "#0E7490",
       "category": "entertainment",
       "screenshots": {
         "iphone": [
