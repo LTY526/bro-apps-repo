@@ -274,6 +274,16 @@
       },
       "versions": [
         {
+          "version": "0.5.3",
+          "buildVersion": "12",
+          "date": "2026-12-30T16:44:44+08:00",
+          "localizedDescription": "Sync bro-design v0.1.2 (matched menu filter chip height to native Liquid Glass filter chips).",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-watch-v0.5.3-b12/bro-watch-0.5.3-unsigned.ipa",
+          "size": 5960920,
+          "sha256": "0ad11480d7ab4715ba12ea49d736cce6883e273cb4efc1d0ce85d5c88451f943",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.5.2",
           "buildVersion": "11",
           "date": "2026-12-30T15:02:38+08:00",
