@@ -334,6 +334,16 @@
       },
       "versions": [
         {
+          "version": "0.5.6",
+          "buildVersion": "15",
+          "date": "2026-12-31T23:17:57+08:00",
+          "localizedDescription": "Revert scroll-minimizing tab bar to the always-visible native iOS 26 TabView (bro-design v0.1.7), plus strict static checks.",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-watch-v0.5.6-b15/bro-watch-0.5.6-unsigned.ipa",
+          "size": 5961965,
+          "sha256": "0cddbcfeff352c2b0d7daaba46f6a6f58f50896033cc377a72f3c70de630ea12",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.5.5",
           "buildVersion": "14",
           "date": "2026-12-31T22:05:07+08:00",
