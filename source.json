@@ -181,6 +181,16 @@
       },
       "versions": [
         {
+          "version": "0.1.7",
+          "buildVersion": "8",
+          "date": "2026-12-31T22:04:53+08:00",
+          "localizedDescription": "Upgrade to bro-design v0.1.6: observe native iOS 26 UITabBar state directly via public hitTest so the 48pt inline + Capture menu FAB stays locked to the collapsed Documents pill with zero desync on partial upward scrolls, while preserving multi-select and drag-flocking.",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-scanner-v0.1.7-b8/bro-scanner-0.1.7-unsigned.ipa",
+          "size": 1603062,
+          "sha256": "a79d056b319a3c620b28c4cc4a7b869b525512d1cdb6961bd9ba7be4304767fb",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.1.6",
           "buildVersion": "7",
           "date": "2026-12-31T16:51:29+08:00",
