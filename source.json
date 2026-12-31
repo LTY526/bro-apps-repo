@@ -171,6 +171,16 @@
       },
       "versions": [
         {
+          "version": "0.1.6",
+          "buildVersion": "7",
+          "date": "2026-12-31T16:51:29+08:00",
+          "localizedDescription": "Adopt bro-design v0.1.5 iOS 26 scroll-minimizing Liquid Glass tab bar and coordinated 48pt inline + Capture menu FAB with exact 28pt mirror symmetry, direct capture menu tap while minimized, clean expansion for multi-select and search, and full drag-flocking & pull-to-refresh preservation.",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-scanner-v0.1.6-b7/bro-scanner-0.1.6-unsigned.ipa",
+          "size": 1593794,
+          "sha256": "d00c5065511721a883820e6df055e09d20bd1266ddaa8e201d1cb670e58f56d4",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.1.5",
           "buildVersion": "6",
           "date": "2026-12-30T16:43:31+08:00",
