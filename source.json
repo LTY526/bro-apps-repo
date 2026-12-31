@@ -191,6 +191,16 @@
       },
       "versions": [
         {
+          "version": "0.1.8",
+          "buildVersion": "9",
+          "date": "2026-12-31T23:17:43+08:00",
+          "localizedDescription": "Revert scroll-minimizing tab bar to the always-visible native iOS 26 TabView and restore the original 56pt floating + Capture menu button (bro-design v0.1.7), plus strict static checks and SC-06 guard.",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-scanner-v0.1.8-b9/bro-scanner-0.1.8-unsigned.ipa",
+          "size": 1542753,
+          "sha256": "7deaede09b1a4cfe047f739b169571a448a5a851505c170f1802e29dfe63052d",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.1.7",
           "buildVersion": "8",
           "date": "2026-12-31T22:04:53+08:00",
