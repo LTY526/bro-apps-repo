@@ -57,6 +57,16 @@
       },
       "versions": [
         {
+          "version": "0.6.4",
+          "buildVersion": "20",
+          "date": "2026-12-31T22:04:05+08:00",
+          "localizedDescription": "Upgrade to bro-design v0.1.6: observe native iOS 26 UITabBar state directly via public hitTest so the 48pt inline + FAB stays locked to the collapsed tab pill with zero desync on partial upward scrolls.",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-finance-v0.6.4-b20/bro-finance-0.6.4-unsigned.ipa",
+          "size": 5248487,
+          "sha256": "11cc861bb8868c30c0b5f588c2e777b87a8ccd9d41b280076660c952e9726b1f",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.6.3",
           "buildVersion": "19",
           "date": "2026-12-31T16:51:19+08:00",
