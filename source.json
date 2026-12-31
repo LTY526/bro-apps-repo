@@ -57,6 +57,16 @@
       },
       "versions": [
         {
+          "version": "0.6.5",
+          "buildVersion": "21",
+          "date": "2026-12-31T23:17:31+08:00",
+          "localizedDescription": "Revert scroll-minimizing tab bar to the always-visible native iOS 26 TabView and restore the original 56pt floating + button (bro-design v0.1.7), plus strict static checks and SC-07 guard.",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-finance-v0.6.5-b21/bro-finance-0.6.5-unsigned.ipa",
+          "size": 5192960,
+          "sha256": "1f5c3d725c1ba6581b3e67c9c5640b6f82cfaaaddc78176733e16c0939f2cba0",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.6.4",
           "buildVersion": "20",
           "date": "2026-12-31T22:04:05+08:00",
