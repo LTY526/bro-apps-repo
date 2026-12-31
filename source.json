@@ -57,6 +57,16 @@
       },
       "versions": [
         {
+          "version": "0.6.3",
+          "buildVersion": "19",
+          "date": "2026-12-31T16:51:19+08:00",
+          "localizedDescription": "Adopt bro-design v0.1.5 iOS 26 scroll-minimizing Liquid Glass tab bar and coordinated 48pt inline + FAB across Home, Accounts, Account Detail, and Schedules (exact 28pt mirror symmetry with the collapsed tab pill, direct tap without expanding the tab bar, and instant expand on scroll up, search, tab switch, or pill tap).",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-finance-v0.6.3-b19/bro-finance-0.6.3-unsigned.ipa",
+          "size": 5241578,
+          "sha256": "f86c8e2940ceb2f074c91f70a3a52d095a02457eed0abb914e6a527522e87c1f",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.6.2",
           "buildVersion": "18",
           "date": "2026-12-30T16:41:28+08:00",
