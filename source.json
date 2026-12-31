@@ -314,6 +314,16 @@
       },
       "versions": [
         {
+          "version": "0.5.5",
+          "buildVersion": "14",
+          "date": "2026-12-31T22:05:07+08:00",
+          "localizedDescription": "Upgrade to bro-design v0.1.6 parity with native iOS 26 UITabBar.hitTest collapse coordination support across User and Admin tabs.",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-watch-v0.5.5-b14/bro-watch-0.5.5-unsigned.ipa",
+          "size": 5986361,
+          "sha256": "04e7ac1909c3e6c962c26ebf5f275329bdab6005ab667afcc574b85cdd4dfb8e",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.5.4",
           "buildVersion": "13",
           "date": "2026-12-31T16:51:38+08:00",
