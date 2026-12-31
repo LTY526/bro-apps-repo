@@ -294,6 +294,16 @@
       },
       "versions": [
         {
+          "version": "0.5.4",
+          "buildVersion": "13",
+          "date": "2026-12-31T16:51:38+08:00",
+          "localizedDescription": "Adopt bro-design v0.1.5 native iOS 26 scroll-minimizing Liquid Glass tab bar across User and Admin tabs with automatic expand on scroll up, tab switch, or pill tap while preserving Requests and Downloads badges.",
+          "downloadURL": "https://github.com/LTY526/bro-apps-repo/releases/download/bro-watch-v0.5.4-b13/bro-watch-0.5.4-unsigned.ipa",
+          "size": 5979145,
+          "sha256": "42f31d72c3dd2fcab426799cf5ca38be71bc32f4db7fce1139ce3d0b3ff82b5c",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.5.3",
           "buildVersion": "12",
           "date": "2026-12-30T16:44:44+08:00",
